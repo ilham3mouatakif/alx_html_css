@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Headphones — Contact</title>
+  <link rel="stylesheet" href="3-styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">HEADPHONES</div>
+      <nav class="nav">
+        <a href="#what">What</a>
+        <a href="#results">Results</a>
+        <a href="#contact" class="btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact us</h2>
+        <p class="lead">Have a question? Drop us a message and we'll get back to you.</p>
+
+        <form class="contact-form" onsubmit="return false;">
+          <div class="row">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Email" required />
+          </div>
+          <textarea name="message" placeholder="Message" required></textarea>
+          <div class="actions">
+            <button class="primary-btn" type="submit">Send message</button>
+            <span class="note">We aim to reply within 48 hours.</span>
+          </div>
+        </form>
+
+      </div>
+    </section>
+  </main>
+</body>
+</html>

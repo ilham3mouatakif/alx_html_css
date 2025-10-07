@@ -1,0 +1,21 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--max-w:1000px;--accent:#FF6565;--container-padding:1rem}
+body{font-family:"Source Sans Pro", Arial;color:#111;background:#fff}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--container-padding)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;border-bottom:1px solid #eee}
+.nav{display:flex;gap:1rem}
+.nav a{padding:.4rem .6rem;text-decoration:none;color:inherit;border-radius:8px}
+.hambtn{display:none;background:transparent;border:none;cursor:pointer;padding:.5rem}
+.hambtn span{display:block;width:24px;height:2px;background:#111;margin:4px 0;transition:all .25s}
+
+/* mobile view */
+@media (max-width:480px){
+  .nav{position:fixed;top:64px;right:0;background:#fff;width:240px;height:calc(100% - 64px);transform:translateX(100%);transition:transform .3s;box-shadow:-8px 0 20px rgba(0,0,0,.08);flex-direction:column;padding:1rem;z-index:1000}
+  .nav.show{transform:translateX(0)}
+  .hambtn{display:block}
+}
+
+/* animate hamburger when active */
+.hambtn.active span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.hambtn.active span:nth-child(2){opacity:0}
+.hambtn.active span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}

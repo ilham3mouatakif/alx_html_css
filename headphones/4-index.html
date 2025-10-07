@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Headphones — Footer</title>
+  <link rel="stylesheet" href="4-styles.css" />
+</head>
+<body>
+  <main>
+    <!-- Assume previous content above -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="col">
+          <div class="logo">HEADPHONES</div>
+          <p class="muted">Comfort • Sound • Design</p>
+        </div>
+        <div class="col">
+          <h4>Navigate</h4>
+          <nav>
+            <a href="#what">What we do</a><br/>
+            <a href="#results">Our results</a><br/>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+        <div class="col">
+          <h4>Follow</h4>
+          <div class="socials">
+            <a href="#" aria-label="twitter">Twitter</a><br/>
+            <a href="#" aria-label="instagram">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <small>© <span id="year"></span> Headphones. All rights reserved.</small>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--max-w:1000px;--accent:#FF6565;--bg:#fff;--muted:#6b6b6b;--container-padding:1rem}
+body{font-family:"Source Sans Pro", Arial;background:var(--bg);color:#111}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--container-padding)}
+.results-pentagons{padding:2rem 0}
+.pentagon-grid{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.pentagon-card{flex:1;min-width:220px;text-align:center;padding:1rem}
+.meta{margin-top:.6rem;color:var(--muted)}
+
+/* CSS pentagon using clip-path */
+.pentagon{
+  width:160px;height:160px;margin:0 auto;
+  background:linear-gradient(135deg,#FFB4B4,#FF6565);
+  clip-path: polygon(50% 0%, 100% 38%, 81% 100%, 19% 100%, 0% 38%);
+  display:flex;align-items:center;justify-content:center;border-radius:8px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* mobile */
+@media (max-width:480px){
+  .pentagon-grid{flex-direction:column}
+}

@@ -1,0 +1,31 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--max-w:1000px;--accent:#FF6565;--muted:#6b6b6b;--container-padding:1rem}
+body{font-family:"Source Sans Pro", Arial;color:#111;background:#fff}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--container-padding)}
+.section-title{margin:1rem 0}
+
+/* cards + metrics same as before */
+.cards{display:flex;gap:1rem;flex-wrap:wrap}
+.card{flex:1;min-width:180px;background:#fafafa;padding:1rem;border-radius:12px;text-align:center;transition:transform .35s ease, box-shadow .35s ease}
+.metric{flex:1;min-width:160px;background:#fafafa;padding:1rem;border-radius:12px;text-align:center;transition:transform .35s}
+
+/* animations - continuous subtle float */
+@keyframes floaty {
+  0% { transform: translateY(0) scale(1) rotate(0deg); }
+  50% { transform: translateY(-8px) scale(1.02) rotate(-1deg); }
+  100% { transform: translateY(0) scale(1) rotate(0deg); }
+}
+
+/* apply animation to row items with slight delays */
+.animated-row .card:nth-child(1){animation: floaty 4s ease-in-out infinite; animation-delay:0s}
+.animated-row .card:nth-child(2){animation: floaty 4s ease-in-out infinite; animation-delay:.6s}
+.animated-row .card:nth-child(3){animation: floaty 4s ease-in-out infinite; animation-delay:1.2s}
+
+/* hover interaction adds scale */
+.card:hover{transform:scale(1.03);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.metric:hover{transform:scale(1.03)}
+
+/* mobile */
+@media (max-width:480px){
+  .cards, .metrics{flex-direction:column}
+}
